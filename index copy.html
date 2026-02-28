@@ -1,0 +1,178 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: "Poppins";
+            line-height: 1.5;
+            padding: 20px;
+            background: #f4f4f9;
+
+        }
+
+        form {
+            max-width: 600px;
+            margin: auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px rgb(18, 15, 15);
+
+        }
+
+        fieldset {
+            border: 2px solid rgb(18, 15, 15);
+            margin-bottom: 20px;
+            border-radius: 7px;
+        }
+
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+            color: rgb(18, 15, 15);
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: 500px;
+        }
+
+        label[ for="male"],
+        label[ for="female"],
+        label[for="other"] {
+            display: inline;
+        }
+
+        label[for="Hostel Accomodation"],
+        label[for="Library Access"] {
+            display: inline;
+        }
+
+        input[type=text],
+        input[type=email],
+        input[type=password],
+        input[type=tel],
+        input[type=date],
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid rgb(18, 15, 15);
+            border-radius: 4px;
+        }
+
+        .radiogroup {
+            display: flex;
+        }
+
+        label[for="desired course"],
+        label[for="campus requirements "] {
+            margin-bottom: 5px;
+        }
+
+        input[ type="button"] {
+            border-radius: 7px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="post">
+        <header>
+            <h1>Student Admission Form</h1>
+            <p> Pls fill out the form below to register for the upcoming semester</p>
+        </header>
+        <aside></aside>
+        <main>
+            <!-- general information -->
+
+            <section>
+                <fieldset>
+                    <legend> Personal Information </legend>
+                    <div style="display: flex; flex-direction: column;">
+                        <label for="full name" id="full_name">
+                            Full Name
+                        </label>
+                        <input type="text" placeholder="E.g Adewunmi Isaac">
+                        <label for="email address" id="email_address">
+                            Email Address
+                        </label>
+                        <input type="text" placeholder=" E.g 123456@gmail.com">
+                        <label for="Password" id="Pass_word">
+                            Password
+                        </label>
+                        <input type="text">
+                        <label for="phone number" id="phone_number">
+                            Phone Number
+                        </label>
+                        <input type="tel" placeholder="123-456-789">
+                        <label for="dare of birth" id="date_of_birth">
+                            Date Of Birth
+                        </label>
+                        <input type="date">
+                    </div>
+                </fieldset>
+            </section>
+            <!-- academic choices -->
+            <section>
+                <fieldset>
+                    <legend> Academic Choices </legend>
+                    <label for="gender" id="gender">
+                        Gender
+                    </label>
+                    <input type="radio" name="Gender"> <label for="male">Male</label>
+                    <input type="radio" name="Gender"> <label for="female"> Female</label>
+                    <input type="radio" name="Gender"> <label for="other">Other</label>
+
+                    <label for="desired course" id="desired_course">
+                        Desired Course
+                    </label>
+                    <select name="Desired courses" id=" desired_course">
+                        <option value=""> Software Engineering</option>
+                        <option value=""> UI/UX</option>
+                        <option value=""> Product Design </option>
+                        <option value=""> Cyber Security</option>
+                    </select>
+
+                    <label for="campus requirements ">
+                        Campus Facilities Needed
+                    </label>
+
+                    <input type="checkbox" name="Hostel Accomodation " id="Hostel_ Accomodation"> <label
+                        for="Hostel Accomodation">Hostel Accomodation</label>
+                    <input type="checkbox" name="24/7 Library Access" id="24/7_ Library _Access">24/7 <label
+                        for="Library Access">Library Access</label>
+                </fieldset>
+            </section>
+            <!-- personal statement -->
+            <section>
+                <fieldset>
+                    <legend>Additional Details</legend>
+                    <label for="">
+                        Why do you want to join the campus?
+                    </label>
+                    <textarea name="" id="" cols="40" rows="20"></textarea>
+                </fieldset>
+                <div>
+                    <center>
+                        <input type="button" value="Submit Application"
+                            style="width:100%; background-color: rgb(42, 205, 42);">
+                    </center>
+                </div>
+            </section>
+    </form>
+    </main>
+
+</body>
+
+</html>
